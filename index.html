@@ -1,0 +1,804 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Samiksha Chougule | Portfolio</title>
+
+    <meta name="description" content="Samiksha Chougule - Electronics and Communication Engineering student, Embedded Systems and Web Development enthusiast.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="#home" class="logo">
+            S<span>.</span>C
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-button">Let's Connect <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-grid"></div>
+
+    <div class="container hero-container">
+
+        <div class="hero-content reveal">
+
+            <div class="availability">
+                <span class="pulse"></span>
+                ENGINEERING THE FUTURE
+            </div>
+
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>
+                Samiksha<br>
+                <span class="gradient-text">Chougule.</span>
+            </h1>
+
+            <h2>
+                I'm an <span id="typing"></span>
+            </h2>
+
+            <p class="hero-description">
+                An Electronics and Communication Engineering student
+                passionate about Embedded Systems, VLSI, IoT and
+                Web Development. I transform innovative ideas into
+                meaningful technology solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Work <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#contact" class="btn outline-btn">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://www.linkedin.com/in/samiksha-chougule-6562a6366" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="mailto:Samikshahc2@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- HERO VISUAL -->
+        <div class="hero-visual reveal">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="profile-frame">
+                <div class="profile-placeholder">
+                    <img src="images/profile.jpg"
+                         alt="Samiksha Chougule"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="profile-initials">SC</div>
+                </div>
+
+                <div class="profile-label">
+                    <span>01 / CREATIVE MIND</span>
+                    <strong>Engineer & Developer</strong>
+                </div>
+            </div>
+
+            <div class="floating-tag tag-one">
+                <i class="fa-solid fa-microchip"></i>
+                Embedded Systems
+            </div>
+
+            <div class="floating-tag tag-two">
+                <i class="fa-solid fa-code"></i>
+                Web Development
+            </div>
+
+            <div class="floating-tag tag-three">
+                <i class="fa-solid fa-brain"></i>
+                AI & Technology
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom container">
+        <span>BASED IN INDIA</span>
+        <span>SCROLL TO EXPLORE <i class="fa-solid fa-arrow-down"></i></span>
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+<section class="stats-section container reveal">
+
+    <div class="stat-card">
+        <h2>8.1<span>+</span></h2>
+        <p>CGPA</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>03</h2>
+        <p>Featured Projects</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>02</h2>
+        <p>Microsoft AI Certifications</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>2026</h2>
+        <p>Graduation Year</p>
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="about section-padding" id="about">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">01 / ABOUT ME</span>
+            <h2>Curious Mind.<br><span class="gradient-text">Creative Engineer.</span></h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-left reveal">
+                <div class="about-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <h3>Where Hardware<br>Meets Software.</h3>
+
+                <p>
+                    I am an Electronics and Communication Engineering
+                    student and software enthusiast with a strong
+                    interest in Embedded Systems and VLSI.
+
+                    Along with my hardware background, I enjoy
+                    Web Development and creating responsive,
+                    data-driven applications.
+                </p>
+
+                <p>
+                    My goal is to combine hardware architecture
+                    knowledge with software development to build
+                    efficient and innovative technology solutions.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Let's work together <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+
+            <div class="about-right reveal">
+
+                <div class="info-card">
+                    <span>01</span>
+                    <div>
+                        <h4>Embedded Systems</h4>
+                        <p>Exploring hardware-software integration and IoT solutions.</p>
+                    </div>
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <div class="info-card">
+                    <span>02</span>
+                    <div>
+                        <h4>Web Development</h4>
+                        <p>Building responsive and interactive digital experiences.</p>
+                    </div>
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+
+                <div class="info-card">
+                    <span>03</span>
+                    <div>
+                        <h4>AI & Technology</h4>
+                        <p>Learning emerging technologies and innovative applications.</p>
+                    </div>
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+<section class="education section-padding" id="education">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">02 / MY JOURNEY</span>
+            <h2>Education & <span class="gradient-text">Learning</span></h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card">
+                    <span class="date">2022 – 2026</span>
+                    <h3>B.E. Electronics & Communication Engineering</h3>
+
+                    <h4>AGM Rural College of Engineering & Technology</h4>
+
+                    <p>Varur, Hubballi, Karnataka</p>
+
+                    <div class="education-score">
+                        <i class="fa-solid fa-award"></i>
+                        8.1 CGPA (Current)
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="timeline-item reveal">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card">
+                    <span class="date">2020 – 2022</span>
+                    <h3>Higher Secondary Education</h3>
+
+                    <h4>Chinmaya PU College of Sciences</h4>
+
+                    <p>Hubballi, Karnataka</p>
+
+                    <div class="education-score">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        64.3%
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section class="skills section-padding" id="skills">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">03 / TECHNICAL EXPERTISE</span>
+            <h2>My Tech <span class="gradient-text">Arsenal</span></h2>
+            <p>Technologies and tools I have explored during my engineering journey.</p>
+        </div>
+
+
+        <div class="skills-grid">
+
+            <div class="skill-category reveal">
+                <div class="skill-category-title">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Programming Languages</h3>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Java</span>
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>C++</span>
+                </div>
+            </div>
+
+
+            <div class="skill-category reveal">
+                <div class="skill-category-title">
+                    <i class="fa-solid fa-globe"></i>
+                    <h3>Web Development</h3>
+                </div>
+
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+
+            <div class="skill-category reveal">
+                <div class="skill-category-title">
+                    <i class="fa-solid fa-database"></i>
+                    <h3>Databases</h3>
+                </div>
+
+                <div class="skill-tags">
+                    <span>MongoDB</span>
+                    <span>SQLite</span>
+                    <span>TimescaleDB</span>
+                    <span>InfluxDB</span>
+                    <span>Neo4j</span>
+                    <span>Graph Databases</span>
+                </div>
+            </div>
+
+
+            <div class="skill-category reveal">
+                <div class="skill-category-title">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h3>Tools & Technologies</h3>
+                </div>
+
+                <div class="skill-tags">
+                    <span>CAD</span>
+                    <span>Cadence</span>
+                    <span>VS Code</span>
+                    <span>Jupyter Notebook</span>
+                    <span>Power BI</span>
+                    <span>GitHub</span>
+                    <span>MATLAB</span>
+                    <span>Keil</span>
+                </div>
+            </div>
+
+
+            <div class="skill-category reveal">
+                <div class="skill-category-title">
+                    <i class="fa-solid fa-network-wired"></i>
+                    <h3>Core Concepts</h3>
+                </div>
+
+                <div class="skill-tags">
+                    <span>DBMS</span>
+                    <span>Operating Systems</span>
+                    <span>Computer Networks</span>
+                    <span>Microcontrollers</span>
+                    <span>AI & ML</span>
+                </div>
+            </div>
+
+
+            <div class="skill-category reveal">
+                <div class="skill-category-title">
+                    <i class="fa-solid fa-people-group"></i>
+                    <h3>Soft Skills</h3>
+                </div>
+
+                <div class="skill-tags">
+                    <span>Communication</span>
+                    <span>Collaboration</span>
+                    <span>Teamwork</span>
+                    <span>Flexibility</span>
+                    <span>Task Planning</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section class="projects section-padding" id="projects">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">04 / SELECTED WORK</span>
+            <h2>Projects That <span class="gradient-text">Matter.</span></h2>
+            <p>Real-world engineering ideas designed to solve practical problems.</p>
+        </div>
+
+
+        <div class="projects-grid">
+
+            <!-- PROJECT 1 -->
+            <article class="project-card reveal">
+
+                <div class="project-visual safety-visual">
+                    <div class="project-number">01</div>
+
+                    <i class="fa-solid fa-shield-halved project-big-icon"></i>
+
+                    <span class="visual-caption">SMART SAFETY SYSTEM</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-type">IOT / EMBEDDED SYSTEMS</span>
+
+                    <h3>Women Safety Night Patrolling Robot</h3>
+
+                    <p>
+                        An autonomous night patrolling robot designed
+                        to detect distress signals and suspicious
+                        activity using sound and motion sensors.
+                    </p>
+
+                    <ul class="project-features">
+                        <li>Live video streaming and GPS tracking</li>
+                        <li>Emergency panic button and siren</li>
+                        <li>IoT-based monitoring dashboard</li>
+                    </ul>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-footer">
+                        <span>2025 – 2026</span>
+                        <span>01 / 03</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 2 -->
+            <article class="project-card reveal">
+
+                <div class="project-visual railway-visual">
+                    <div class="project-number">02</div>
+
+                    <i class="fa-solid fa-train-subway project-big-icon"></i>
+
+                    <span class="visual-caption">RAILWAY TRACK MONITORING</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-type">ROBOTICS / IOT</span>
+
+                    <h3>Railway Track Crack Detection</h3>
+
+                    <p>
+                        A robotic track monitoring system that uses
+                        ultrasonic or IR sensors to detect cracks
+                        and structural gaps.
+                    </p>
+
+                    <ul class="project-features">
+                        <li>Real-time track fault detection</li>
+                        <li>GPS-based fault location reporting</li>
+                        <li>Obstacle detection and automatic braking</li>
+                    </ul>
+
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>C</span>
+                        <span>Arduino IDE</span>
+                    </div>
+
+                    <div class="project-footer">
+                        <span>2023 – 2024</span>
+                        <span>02 / 03</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 3 -->
+            <article class="project-card reveal">
+
+                <div class="project-visual alarm-visual">
+                    <div class="project-number">03</div>
+
+                    <i class="fa-solid fa-car-side project-big-icon"></i>
+
+                    <span class="visual-caption">DRIVER SAFETY TECHNOLOGY</span>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-type">EMBEDDED / AUTOMATION</span>
+
+                    <h3>Anti-Alarm For Drives</h3>
+
+                    <p>
+                        A driver drowsiness detection system that
+                        monitors eyelid movement and activates
+                        alerts when prolonged eye closure is detected.
+                    </p>
+
+                    <ul class="project-features">
+                        <li>IR eye-blink sensor or camera monitoring</li>
+                        <li>Buzzer and vibration alerts</li>
+                        <li>IoT and GPS emergency notifications</li>
+                    </ul>
+
+                    <div class="project-tech">
+                        <span>Arduino IDE</span>
+                        <span>Python</span>
+                        <span>C</span>
+                    </div>
+
+                    <div class="project-footer">
+                        <span>2023 – 2024</span>
+                        <span>03 / 03</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATIONS -->
+<section class="certifications section-padding" id="certifications">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">05 / CONTINUOUS LEARNING</span>
+            <h2>Certifications & <span class="gradient-text">Training</span></h2>
+        </div>
+
+        <div class="cert-grid">
+
+            <div class="cert-card reveal">
+                <i class="fa-brands fa-microsoft"></i>
+                <h3>Microsoft AI Certifications</h3>
+                <p>Earned two Microsoft AI certifications in early 2026.</p>
+                <span>2026</span>
+            </div>
+
+            <div class="cert-card reveal">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Deloitte & TATA Simulations</h3>
+                <p>Forage professional job simulations in Cyber and Technology, ESG, Cybersecurity, Analyst and Data Analysis.</p>
+                <span>Forage</span>
+            </div>
+
+            <div class="cert-card reveal">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Web Development</h3>
+                <p>Completed Web Development training at Placemantra Academy.</p>
+                <span>Training</span>
+            </div>
+
+            <div class="cert-card reveal">
+                <i class="fa-solid fa-microchip"></i>
+                <h3>Intel India STEM Skills</h3>
+                <p>Participated in the Intel India STEM Skills Program for Women via Learning Links Foundation.</p>
+                <span>Program</span>
+            </div>
+
+            <div class="cert-card reveal">
+                <i class="fa-solid fa-user-shield"></i>
+                <h3>Cyber Security & Ethical Hacking</h3>
+                <p>Training from Rinxes.</p>
+                <span>Training</span>
+            </div>
+
+            <div class="cert-card reveal">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>TATA Crucible Campus Quiz</h3>
+                <p>Participated in the TATA Crucible Campus Quiz.</p>
+                <span>Participation</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements section-padding">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">06 / MILESTONES</span>
+            <h2>Achievements & <span class="gradient-text">Experience</span></h2>
+        </div>
+
+        <div class="achievement-list">
+
+            <div class="achievement-item reveal">
+                <span class="achievement-icon">
+                    <i class="fa-solid fa-award"></i>
+                </span>
+                <div>
+                    <h3>Microsoft AI Certifications</h3>
+                    <p>Successfully earned two Microsoft AI certifications within a single week in early 2026.</p>
+                </div>
+            </div>
+
+            <div class="achievement-item reveal">
+                <span class="achievement-icon">
+                    <i class="fa-solid fa-trophy"></i>
+                </span>
+                <div>
+                    <h3>Convolve 4.0</h3>
+                    <p>Participated in the Convolve 4.0 technical event.</p>
+                </div>
+            </div>
+
+            <div class="achievement-item reveal">
+                <span class="achievement-icon">
+                    <i class="fa-solid fa-car-battery"></i>
+                </span>
+                <div>
+                    <h3>EV Academy Internship</h3>
+                    <p>Completed internship training focused on EV powertrain reassembly and battery management systems.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact section-padding" id="contact">
+
+    <div class="container">
+
+        <div class="contact-box reveal">
+
+            <div class="contact-left">
+
+                <span class="section-label">07 / GET IN TOUCH</span>
+
+                <h2>Have an idea?<br>
+                    <span class="gradient-text">Let's Connect.</span>
+                </h2>
+
+                <p>
+                    I'm always open to connecting with people,
+                    learning new technologies and exploring
+                    opportunities in engineering and software development.
+                </p>
+
+                <div class="contact-details">
+
+                    <a href="mailto:Samikshahc2@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                        Samikshahc2@gmail.com
+                    </a>
+
+                    <a href="tel:+919900890928">
+                        <i class="fa-solid fa-phone"></i>
+                        +91 9900890928
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/samiksha-chougule-6562a6366" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                        LinkedIn Profile
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <form class="contact-form" id="contactForm">
+
+                <h3>Send Me a Message</h3>
+
+                <input type="text" id="name"
+                       placeholder="Your Name" required>
+
+                <input type="email" id="email"
+                       placeholder="Your Email" required>
+
+                <input type="text" id="subject"
+                       placeholder="Subject" required>
+
+                <textarea id="message"
+                          placeholder="Write your message..."
+                          rows="5" required></textarea>
+
+                <button type="submit" class="btn primary-btn">
+                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">S<span>.</span>C</a>
+
+        <p>Designed & Developed by Samiksha Chougule.</p>
+
+        <a href="#home" class="back-top">
+            Back to top ↑
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © <span id="year"></span> Samiksha Chougule. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
